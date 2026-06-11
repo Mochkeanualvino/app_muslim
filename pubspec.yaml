@@ -1,0 +1,37 @@
+name: app_muslim
+description: "A premium Muslim application named Hijraziee."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: '>=3.10.7 <4.0.0' # Format environment yang lebih standar
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.2
+  http: ^1.2.1
+  intl: ^0.20.2
+  google_fonts: ^8.0.2
+  hijri: ^3.0.0
+  easy_date_timeline: any
+  cupertino_icons: ^1.0.0
+
+  
+  # Ganti flutter_qiblah + geolocator dengan ini (support web)
+  flutter_qiblah: ^3.2.0
+  geolocator: ^14.0.2
+  
+  # Ganti youtube_player_flutter dengan ini (support web)
+  youtube_player_iframe: ^6.0.2
+
+  # Persistent storage untuk data login & preferensi
+  shared_preferences: ^2.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0    # Pakai v3.0.0, jangan v6.0.0
+
+flutter:
+  uses-material-design: true
